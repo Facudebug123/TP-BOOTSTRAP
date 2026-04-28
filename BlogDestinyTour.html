@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Blog de Destinos</title>
+    <link rel="stylesheet" href="styles/BlogDestinyTour.css" />
+    <!-- Google Fonts para un look más "revista" -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+          <!-- LOGO -->
+          <a class="navbar-brand" href="index.html">
+            <img
+              src="assets/img/Destino Ideal en paraíso tropical.png"
+              alt="Logo Turismo"
+              class="logo"
+            />
+          </a>
+          <!-- BOTON HAMBURGUESA -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuNavbar"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!-- MENU -->
+          <div class="collapse navbar-collapse" id="menuNavbar">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Menú
+                </a>
+
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li>
+                    <a class="dropdown-item" href="DestinyTour.html"
+                      >Destinos</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="Agency.html">Agencias</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="Price.html">Precios</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="ContactoFormulario.html"
+                      >Contacto</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="EducativoPhishing.html"
+                      >Educacion Phishing</a
+                    >
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <header class="blog-header">
+      <h1 class="titulo">🌎 Blog de Destinos</h1>
+      <p class="subtitle">Crónicas de viajes y experiencias</p>
+    </header>
+
+    <!-- FILTROS -->
+    <div class="filtros">
+      <button class="filtro-btn active" data-filter="all">Todos</button>
+      <button class="filtro-btn" data-filter="playa">Playa</button>
+      <button class="filtro-btn" data-filter="montana">Montaña</button>
+      <button class="filtro-btn" data-filter="cultura">Cultura</button>
+      <button class="filtro-btn" data-filter="gastronomia">Gastronomía</button>
+    </div>
+
+    <!-- DESTINOS -->
+    <div class="grid">
+      <article class="post montana reveal">
+        <h2>Jujuy</h2>
+        <p>Paisajes únicos 🏔️</p>
+        <span class="tag">Montaña</span>
+      </article>
+
+      <article class="post playa reveal">
+        <h2>Caribe</h2>
+        <p>Agua cristalina 💙</p>
+        <span class="tag">Playa</span>
+      </article>
+
+      <article class="post montana reveal">
+        <h2>Suiza</h2>
+        <p>Montañas nevadas ❄️</p>
+        <span class="tag">Montaña</span>
+      </article>
+
+      <article class="post playa reveal">
+        <h2>Miami</h2>
+        <p>Playas y vida nocturna 🌊</p>
+        <span class="tag">Playa</span>
+      </article>
+
+      <article class="post montana reveal">
+        <h2>Bariloche</h2>
+        <p>Lagos y montañas 🏞️</p>
+        <span class="tag">Montaña</span>
+      </article>
+
+      <article class="post playa reveal">
+        <h2>Brasil</h2>
+        <p>Playas tropicales 🌴</p>
+        <span class="tag">Playa</span>
+      </article>
+
+      <article class="post cultura reveal">
+        <h2>Roma</h2>
+        <p>Historia y arquitectura 🏛️</p>
+        <span class="tag">Cultura</span>
+      </article>
+
+      <article class="post gastronomia reveal">
+        <h2>México</h2>
+        <p>Comida increíble 🌮🔥</p>
+        <span class="tag">Gastronomía</span>
+      </article>
+    </div>
+
+    <!-- COMENTARIOS -->
+    <section class="comentarios container">
+      <h2>💬 Comentarios</h2>
+
+      <div class="comentario montana">
+        <div class="avatar"></div>
+        <p><strong>Lucas:</strong> Jujuy es increíble 😍</p>
+      </div>
+
+      <div class="comentario playa">
+        <div class="avatar"></div>
+        <p><strong>Martín:</strong> El Caribe es un paraíso 💙</p>
+      </div>
+
+      <div class="comentario montana">
+        <div class="avatar"></div>
+        <p><strong>Valentina:</strong> Suiza es hermosa ❄️</p>
+      </div>
+
+      <div class="comentario playa">
+        <div class="avatar"></div>
+        <p><strong>Diego:</strong> Miami es increíble 🌊</p>
+      </div>
+
+      <div class="comentario montana">
+        <div class="avatar"></div>
+        <p><strong>Camila:</strong> Bariloche es mágico 🏞️</p>
+      </div>
+
+      <div class="comentario playa">
+        <div class="avatar"></div>
+        <p><strong>Sofía:</strong> Brasil fue el mejor viaje 🌴</p>
+      </div>
+
+      <div class="comentario cultura">
+        <div class="avatar"></div>
+        <p><strong>María:</strong> Roma tiene una historia impresionante 🏛️</p>
+      </div>
+
+      <div class="comentario gastronomia">
+        <div class="avatar"></div>
+        <p><strong>Juan:</strong> México tiene la mejor comida 🌮🔥</p>
+      </div>
+    </section>
+    <a href="DestinyTour.html" class="Volver">⬅️Volver a Destinos</a>
+
+    <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        // --- FILTRO POR CATEGORÍAS (jQuery) ---
+        $(".filtro-btn").click(function () {
+          const filtro = $(this).data("filter");
+
+          $(".filtro-btn").removeClass("active");
+          $(this).addClass("active");
+
+          if (filtro === "all") {
+            $(".post, .comentario").fadeIn(400);
+          } else {
+            $(".post, .comentario").hide();
+            // Filtramos tanto los posts como los comentarios
+            $(`.post.${filtro}, .comentario.${filtro}`).fadeIn(400);
+          }
+        });
+
+        // --- ANIMACIONES AL HACER SCROLL ---
+        // Usamos Intersection Observer para detectar visibilidad
+        const observerOptions = {
+          threshold: 0.1,
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              $(entry.target).addClass("active");
+            }
+          });
+        }, observerOptions);
+
+        // Observamos todos los elementos con la clase reveal
+        $(".reveal").each(function () {
+          observer.observe(this);
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,235 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.5);
+  height: 150px;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1030;
+}
+
+.logo {
+  width: 100px;
+  height: 100px;
+  transition: transform 0.3s ease;
+}
+.logo:hover {
+  transform: rotate(5deg) scale(1.1);
+}
+.table-responsive {
+  margin-top: 50px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 20px;
+  backdrop-filter: blur(10px);
+}
+.table {
+  color: white !important;
+  vertical-align: middle;
+}
+.table thead th {
+  border-bottom: 2px solid #38bdf8;
+  color: #38bdf8;
+  font-size: 1.2rem;
+}
+.table-hover tbody tr:hover {
+  background-color: rgba(56, 189, 248, 0.15) !important;
+  color: #38bdf8 !important;
+  transition: 0.3s;
+}
+.tooltip-inner {
+  background-color: #38bdf8 !important;
+  color: #0f172a !important;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+.bs-tooltip-top .tooltip-arrow::before {
+  border-top-color: #38bdf8 !important;
+}
+@media (max-width: 768px) {
+  .header {
+    height: 100px;
+    padding: 0 15px;
+  }
+  .logo {
+    width: 70px;
+    height: 70px;
+  }
+}
+body {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+  text-align: center;
+  padding: 50px;
+  margin: 0;
+  font-family: "Archivo Black", sans-serif;
+}
+h1 {
+  font-size: 2.5rem;
+  margin-top: 10%;
+  margin-bottom: 20px;
+}
+#switch {
+  display: none;
+}
+.toggle {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 30px;
+}
+.toggle label {
+  width: 50px;
+  height: 25px;
+  background: #334155;
+  border-radius: 20px;
+  position: relative;
+  cursor: pointer;
+}
+.toggle label::after {
+  content: "";
+  width: 20px;
+  height: 20px;
+  background: #38bdf8;
+  position: absolute;
+  top: 2.5px;
+  left: 3px;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+/* 🔥 MOVIMIENTO */
+#switch:checked + .toggle label::after {
+  transform: translateX(24px);
+}
+
+/* TABLA */
+.tabla {
+  display: flex;
+  justify-content: center;
+  /* gap: 20px; */
+}
+
+/* ANIMACION */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* PLAN */
+.plan {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 25px;
+  border-radius: 15px;
+  width: 230px;
+  position: relative;
+  /* overflow: hidden; */
+
+  animation: aparecer 0.6s ease forwards;
+  transition: all 0.3s ease;
+}
+
+/* DELAY PRO */
+.plan:nth-child(1) {
+  animation-delay: 0.2s;
+}
+.plan:nth-child(2) {
+  animation-delay: 0.4s;
+}
+.plan:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+/* HOVER PRO */
+.plan:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(56, 189, 248, 0.4);
+}
+
+/* GLOW */
+.plan::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 15px;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(56, 189, 248, 0.3),
+    transparent
+  );
+  opacity: 0;
+  transition: 0.3s;
+  pointer-events: none;
+}
+.plan:hover::before {
+  opacity: 1;
+}
+.destacado {
+  border: 2px solid #38bdf8;
+}
+.precio {
+  font-size: 2rem;
+  margin: 15px 0;
+  color: #38bdf8;
+}
+.anio {
+  display: none;
+}
+#switch:checked ~ .tabla .mes {
+  display: none;
+}
+#switch:checked ~ .tabla .anio {
+  display: inline;
+}
+.plan ul {
+  list-style: none;
+  text-align: left;
+}
+.plan ul li {
+  margin: 10px 0;
+  position: relative;
+  cursor: pointer;
+}
+.plan ul li::after {
+  content: attr(data-info);
+  position: absolute;
+  bottom: 120%;
+  left: 0;
+  background: #38bdf8;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  opacity: 0;
+  transition: 0.3s;
+}
+.plan ul li:hover::after {
+  opacity: 1;
+}
+.plan button {
+  margin-top: 20px;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #38bdf8;
+  color: black;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.plan button:hover {
+  transform: scale(1.05);
+}

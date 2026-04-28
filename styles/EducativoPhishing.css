@@ -1,0 +1,79 @@
+/* General */
+body {
+  background-color: #f8f9fa;
+  font-family: "Roboto", sans-serif;
+}
+
+/* Estilos para el Sprite CSS */
+/* Supongamos que tenemos una imagen única 'assets/img/sprites-seguridad.png' */
+.sprite {
+  background-image: url("../assets/img/sprites-seguridad.png"); /* Ruta ficticia para el ejemplo */
+  background-repeat: no-repeat;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+/* Iconos de Redes Sociales en Footer (Sprite) */
+.icon-social-fb {
+  width: 32px;
+  height: 32px;
+  background-position: 0 0;
+}
+.icon-social-ig {
+  width: 32px;
+  height: 32px;
+  background-position: -32px 0;
+}
+.icon-social-tw {
+  width: 32px;
+  height: 32px;
+  background-position: -64px 0;
+}
+
+/* Icono personalizado para botón (Sprite) */
+.icon-btn-check {
+  width: 20px;
+  height: 20px;
+  background-position: -96px 0;
+}
+
+/* Simulación de Navegador */
+.fake-browser {
+  background: white;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.browser-bar {
+  font-family: monospace;
+  font-size: 0.9rem;
+}
+
+.spot-error {
+  cursor: help;
+  transition: 0.3s;
+}
+
+.spot-error:hover {
+  background-color: rgba(255, 0, 0, 0.05);
+}
+
+/* Cards y Navbar */
+.navbar-brand {
+  font-family: "Archivo Black", sans-serif;
+  letter-spacing: 1px;
+}
+
+.card {
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Validación */
+.is-invalid {
+  border-color: #dc3545 !important;
+  background-image: none !important; /* Limpiar íconos default de bootstrap si se desea */
+}

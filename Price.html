@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Precios</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="styles/Price.css" />
+  </head>
+
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+          <!-- LOGO -->
+          <a class="navbar-brand" href="index.html">
+            <img
+              src="assets/img/Destino Ideal en paraíso tropical.png"
+              alt="Logo Turismo"
+              class="logo"
+            />
+          </a>
+          <!-- BOTON HAMBURGUESA -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuNavbar"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!-- MENU -->
+          <div class="collapse navbar-collapse" id="menuNavbar">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Menú
+                </a>
+
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li>
+                    <a class="dropdown-item" href="DestinyTour.html"
+                      >Destinos</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="Agency.html">Agencias</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="ContactoFormulario.html"
+                      >Contacto</a
+                    >
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="EducativoPhishing.html"
+                      >Educacion Phishing</a
+                    >
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="container py-5">
+      <h1 class="text-center mb-4 text-white">🌎 Planes de Viaje</h1>
+
+      <div class="d-flex justify-content-center align-items-center mb-5">
+        <input type="checkbox" id="switch" class="d-none" />
+        <div class="toggle d-flex align-items-center">
+          <span class="text-white me-2">Mensual</span>
+          <label for="switch" class="mb-0"></label>
+          <span class="text-white ms-2">Anual</span>
+        </div>
+      </div>
+
+      <div class="row g-4 justify-content-center tabla">
+        <div class="col-md-4">
+          <div
+            class="plan p-4 h-100 text-center border rounded shadow-sm bg-dark text-white"
+          >
+            <h2>Jujuy</h2>
+            <p class="precio display-4 my-3">
+              <span class="mes"> $100</span>
+              <span class="anio"> $80</span>
+            </p>
+            <ul class="list-unstyled mb-4">
+              <li
+                class="py-2 border-bottom border-secondary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="right"
+                title="Incluye hospedaje básico"
+              >
+                ✔ Hospedaje
+              </li>
+              <li
+                class="py-2 border-bottom border-secondary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="right"
+                title="Excursión guiada"
+              >
+                ✔ Tours
+              </li>
+              <li
+                class="py-2 border-bottom border-secondary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="right"
+                title="Desayuno incluido"
+              >
+                ✔ Comida
+              </li>
+            </ul>
+            <button class="btn btn-outline-light w-100 py-2">Elegir</button>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div
+            class="plan destacado p-4 h-100 text-center border border-primary rounded shadow bg-dark text-white position-relative"
+          >
+            <span
+              class="badge bg-primary position-absolute top-0 start-50 translate-middle"
+              >RECOMENDADO</span
+            >
+            <h2>Brasil</h2>
+            <p class="precio display-4 my-3">
+              <span class="mes">$250</span>
+              <span class="anio">$200</span>
+            </p>
+            <ul class="list-unstyled mb-4">
+              <li
+                class="py-2 border-bottom border-secondary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="right"
+                title="Hotel 4 estrellas"
+              >
+                ✔ Hospedaje
+              </li>
+              <li
+                class="py-2 border-bottom border-secondary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="right"
+                title="Acceso a playas premium"
+              >
+                ✔ Playas
+              </li>
+              <li
+                class="py-2 border-bottom border-secondary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="right"
+                title="Comidas ilimitadas"
+              >
+                ✔ All inclusive
+              </li>
+            </ul>
+            <button class="btn btn-primary w-100 py-2">Elegir</button>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div
+            class="plan p-4 h-100 text-center border rounded shadow-sm bg-dark text-white"
+          >
+            <h2>Europa</h2>
+            <p class="precio display-4 my-3">
+              <span class="mes">$500</span>
+              <span class="anio">$420</span>
+            </p>
+            <ul class="list-unstyled mb-4">
+              <li
+                class="py-2 border-bottom border-secondary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="right"
+                title="Hoteles de lujo"
+              >
+                ✔ Hospedaje
+              </li>
+              <li
+                class="py-2 border-bottom border-secondary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="right"
+                title="Acceso a museos"
+              >
+                ✔ Cultura
+              </li>
+              <li
+                class="py-2 border-bottom border-secondary"
+                data-bs-toggle="tooltip"
+                data-bs-placement="right"
+                title="Viajes entre países"
+              >
+                ✔ Transporte
+              </li>
+            </ul>
+            <button class="btn btn-outline-light w-100 py-2">Elegir</button>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        // Inicializar Tooltips de Bootstrap
+        var tooltipTriggerList = [].slice.call(
+          document.querySelectorAll('[data-bs-toggle="tooltip"]'),
+        );
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+          return new bootstrap.Tooltip(tooltipTriggerEl);
+        });
+
+        // Hover dinámico con jQuery
+        $(".plan").hover(
+          function () {
+            $(this).addClass("shadow-lg").css("transform", "scale(1.05)");
+            $(this)
+              .find(".btn")
+              .removeClass("btn-outline-light")
+              .addClass("btn-light text-dark");
+          },
+          function () {
+            $(this).removeClass("shadow-lg").css("transform", "scale(1)");
+            if (!$(this).hasClass("destacado")) {
+              $(this)
+                .find(".btn")
+                .removeClass("btn-light text-dark")
+                .addClass("btn-outline-light");
+            }
+          },
+        );
+
+        // Lógica del switch de precios
+        $("#switch").on("change", function () {
+          if ($(this).is(":checked")) {
+            $(".mes").fadeOut(200, function () {
+              $(".anio").fadeIn(200);
+            });
+          } else {
+            $(".anio").fadeOut(200, function () {
+              $(".mes").fadeIn(200);
+            });
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

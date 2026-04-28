@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turismo</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/index.css" />
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+          <!-- LOGO -->
+          <a class="navbar-brand" href="index.html">
+            <img
+              src="assets/img/Destino Ideal en paraíso tropical.png"
+              alt="Logo Turismo"
+              class="logo"
+            />
+          </a>
+          <!-- BOTON HAMBURGUESA -->
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuNavbar"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <!-- MENU -->
+          <div class="collapse navbar-collapse" id="menuNavbar">
+            <ul class="navbar-nav ms-auto">
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  href="#"
+                  role="button"
+                  data-bs-toggle="dropdown"
+                  aria-expanded="false"
+                >
+                  Menú
+                </a>
+
+                <ul class="dropdown-menu dropdown-menu-end">
+                  <li>
+                    <a class="dropdown-item" href="DestinyTour.html">
+                      Destinos
+                    </a>
+                  </li>
+
+                  <li>
+                    <a class="dropdown-item" href="Agency.html"> Agencias </a>
+                  </li>
+
+                  <li>
+                    <a class="dropdown-item" href="Price.html"> Precios </a>
+                  </li>
+
+                  <li>
+                    <a class="dropdown-item" href="ContactoFormulario.html">
+                      Contacto
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="EducativoPhishing.html">
+                      Educacion Phishing
+                    </a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <video autoplay muted loop playsinline class="video-fondo">
+        <source
+          src="https://cdn-video.y.co/upload/f_auto,q_70,c_fill,ar_16:9,w_1280/v1708037304/landing-video-homepage-2022_nqvybq.webm"
+          type="video/mp4"
+        />
+      </video>
+      <div class="overlay"></div>
+      <article class="hero-texto">
+        <h2 class="titulo">Explorá nuevos destinos</h2>
+        <p class="subtitulo">Viví experiencias únicas alrededor del mundo</p>
+      </article>
+    </section>
+    <section class="destinos mt-5">
+      <div class="card">
+        <img src="https://picsum.photos/200/150" />
+        <h3>Jujuy</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/200/151" />
+        <h3>Brasil</h3>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/200/152" />
+        <h3>Europa</h3>
+      </div>
+    </section>
+    <div class="contenedor">
+      <div class="card2">
+        <span class="numero n1" data-target="150"></span>
+        <p>Destinos</p>
+      </div>
+
+      <div class="card2">
+        <span class="numero n2" data-target="500"></span>
+        <p>Viajeros felices</p>
+      </div>
+
+      <div class="card2">
+        <span class="numero n3" data-target="1200"></span>
+        <p>Reservas</p>
+      </div>
+    </div>
+
+    <section class="testimonios">
+      <div
+        id="carouselTestimonios"
+        class="carousel slide"
+        data-bs-ride="carousel"
+      >
+        <div class="carousel-inner">
+          <!-- TESTIMONIO 1 -->
+          <div class="carousel-item active">
+            <div class="testimonio-box">
+              <h3>⭐⭐⭐⭐⭐</h3>
+
+              <p>
+                La verdad quedé muy conforme con el servicio. Todo cargó rápido
+                y la navegación es muy intuitiva.
+              </p>
+
+              <strong>- Usuario de Jujuy</strong>
+            </div>
+          </div>
+
+          <!-- TESTIMONIO 2 -->
+          <div class="carousel-item">
+            <div class="testimonio-box">
+              <h3>⭐⭐⭐⭐⭐</h3>
+
+              <p>
+                Excelente experiencia. Encontré destinos rápido y la página
+                funciona muy fluida.
+              </p>
+
+              <strong>- María, Salta</strong>
+            </div>
+          </div>
+
+          <!-- TESTIMONIO 3 -->
+          <div class="carousel-item">
+            <div class="testimonio-box">
+              <h3>⭐⭐⭐⭐</h3>
+
+              <p>Muy moderna y fácil de usar. Me gustó mucho el diseño.</p>
+
+              <strong>- Lucas, Tucumán</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- BOTON IZQUIERDA -->
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselTestimonios"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <!-- BOTON DERECHA -->
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselTestimonios"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- NEWSLETTER -->
+        <div class="footer-box">
+          <h3>Newsletter</h3>
+          <p>Recibí promociones, destinos exclusivos y novedades de viajes.</p>
+
+          <a href="FormularioHome.html" class="footer-btn">
+            Suscribite Ahora
+          </a>
+        </div>
+
+        <!-- REDES -->
+        <div class="footer-box">
+          <h3>Redes Sociales</h3>
+
+          <div class="redes">
+            <a href="https://www.facebook.com/fiunju/" target="_blank">
+              <span>📘</span> Facebook
+            </a>
+
+            <a href="https://www.instagram.com/fiunju/" target="_blank">
+              <span>📸</span> Instagram
+            </a>
+
+            <a href="#"> <span>🐦</span> Twitter </a>
+          </div>
+        </div>
+
+        <!-- MAPA -->
+        <div class="footer-box">
+          <h3>Ubicación</h3>
+
+          <iframe
+            src="https://www.google.com/maps?q=Jujuy,Argentina&output=embed"
+            title="Mapa"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="footer-copy">
+        <p>© 2026 Turismo Premium — Todos los derechos reservados</p>
+      </div>
+    </footer>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <script>
+      $(".numero").each(function () {
+        let elemento = $(this);
+
+        let destino = elemento.data("target");
+
+        $({ contador: 0 }).animate(
+          { contador: destino },
+          {
+            duration: 3000,
+
+            step: function () {
+              elemento.text(Math.floor(this.contador));
+            },
+
+            complete: function () {
+              elemento.text(destino + "+");
+            },
+          },
+        );
+      });
+    </script>
+    <script>
+      $(".titulo").hide().fadeIn(2000);
+
+      $(".subtitulo").hide().delay(1000).fadeIn(2000);
+    </script>
+  </body>
+</html>

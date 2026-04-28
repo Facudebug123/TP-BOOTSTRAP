@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Educación sobre Phishing | Ciberseguridad</title>
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles/EducativoPhishing.css" />
+  </head>
+  <body>
+    <!-- Navbar con Iconos -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="#"
+          ><i class="fas fa-shield-halved me-2"></i>SafeWeb</a
+        >
+        <div class="navbar-nav ms-auto">
+          <a class="nav-link" href="index.html"
+            ><i class="fas fa-house me-1"></i>Inicio</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-5">
+      <header class="text-center mb-5">
+        <h1 class="display-4">Aprende a Identificar el Phishing</h1>
+        <p class="lead">
+          La ciberseguridad comienza con la educación. No te conviertas en el
+          próximo anzuelo.
+        </p>
+        <button
+          class="btn btn-danger btn-lg mt-3"
+          data-bs-toggle="modal"
+          data-bs-target="#modalPhishing"
+        >
+          <i class="fas fa-bug me-2"></i>Simulación de phishing
+        </button>
+      </header>
+
+      <!-- Cards Educativas -->
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-warning">
+            <div class="card-body text-center">
+              <i class="fas fa-envelope-open-text fa-3x mb-3 text-warning"></i>
+              <h5 class="card-title">Remitente Sospechoso</h5>
+              <p class="card-text">
+                Revisa siempre la dirección de correo. Los estafadores usan
+                dominios similares pero incorrectos.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-danger">
+            <div class="card-body text-center">
+              <i class="fas fa-clock fa-3x mb-3 text-danger"></i>
+              <h5 class="card-title">Sentido de Urgencia</h5>
+              <p class="card-text">
+                Si el mensaje dice "Tu cuenta será bloqueada en 5 minutos", ¡Ten
+                cuidado! Es una trampa común.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 shadow-sm border-primary">
+            <div class="card-body text-center">
+              <i class="fas fa-link fa-3x mb-3 text-primary"></i>
+              <h5 class="card-title">Links Engañosos</h5>
+              <p class="card-text">
+                Pasa el cursor sobre el botón sin hacer clic para ver la
+                dirección real a donde te dirige.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulario de Suscripción con Validación -->
+      <section class="mt-5 p-4 bg-light rounded border">
+        <h3>Recibe alertas de seguridad</h3>
+        <form id="formSuscripcion" class="row g-3" novalidate>
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control"
+              id="nombreUser"
+              placeholder="Tu nombre"
+              required
+              pattern="[A-Za-z\s]{3,20}"
+            />
+            <div class="invalid-feedback">
+              Por favor, ingresa un nombre válido (3-20 letras).
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="email"
+              class="form-control"
+              id="emailUser"
+              placeholder="Tu correo electrónico"
+              required
+            />
+            <div class="invalid-feedback">
+              Ingresa un formato de correo válido.
+            </div>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn btn-dark">
+              <i class="sprite icon-btn-check me-2"></i>Suscribirse
+            </button>
+          </div>
+        </form>
+        <div id="feedbackSuscripcion" class="mt-2 text-success fw-bold"></div>
+      </section>
+    </main>
+
+    <!-- Modal de Simulación -->
+    <div class="modal fade" id="modalPhishing" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header bg-danger text-white">
+            <h5 class="modal-title">
+              <i class="fas fa-triangle-exclamation me-2"></i>ADVERTENCIA
+              EDUCATIVA
+            </h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="modal"
+              aria-label="Close"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="alert alert-info">
+              <strong>Instrucciones:</strong> Identifica los errores en este
+              "sitio web" falso. Haz clic en las zonas que te parezcan
+              sospechosas.
+            </div>
+
+            <!-- Simulación de Sitio Fake -->
+            <div class="fake-browser border rounded">
+              <div
+                class="browser-bar p-2 bg-light border-bottom d-flex align-items-center"
+              >
+                <span class="badge bg-secondary me-2">URL:</span>
+                <span
+                  class="text-danger fw-bold spot-error"
+                  data-info="¡Error! La URL correcta debería ser 'bancoseguro.com', no '.net-login.info'."
+                  >www.bancoseguro-net-login.info/secure</span
+                >
+              </div>
+              <div class="p-4 text-center">
+                <h2 class="mb-4">Ingreso Clientes</h2>
+                <form onsubmit="return false;">
+                  <input
+                    type="text"
+                    class="form-control mb-2"
+                    placeholder="Usuario"
+                    disabled
+                  />
+                  <input
+                    type="password"
+                    class="form-control mb-3"
+                    placeholder="Contraseña"
+                    disabled
+                  />
+                  <div class="alert alert-warning py-1 small">
+                    Nota: No se permite el ingreso de datos reales aquí.
+                  </div>
+                  <button
+                    class="btn btn-primary w-100 spot-error"
+                    data-info="¡Señal de fraude! Los bancos nunca te piden datos mediante links externos de urgencia."
+                  >
+                    Iniciar Sesión
+                  </button>
+                </form>
+              </div>
+            </div>
+            <div
+              id="phishFeedback"
+              class="mt-3 p-3 bg-dark text-warning rounded d-none"
+            ></div>
+          </div>
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Entendido
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="bg-dark text-white pt-4 pb-2">
+      <div class="container text-center">
+        <div class="mb-3">
+          <!-- Sprites en Redes Sociales -->
+          <a href="#" class="sprite icon-social-fb me-3" title="Facebook"></a>
+          <a href="#" class="sprite icon-social-ig me-3" title="Instagram"></a>
+          <a href="#" class="sprite icon-social-tw" title="Twitter"></a>
+        </div>
+        <p>
+          &copy; 2026 Proyecto Educativo Phishing.
+          <i class="fas fa-lock text-info"></i>
+        </p>
+      </div>
+    </footer>
+
+    <script src="node_modules/jquery/dist/jquery.min.js"></script>
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      $(document).ready(function () {
+        // Interacción: Identificar errores en la simulación
+        $(".spot-error").click(function () {
+          const info = $(this).data("info");
+          $("#phishFeedback").text(info).removeClass("d-none").hide().fadeIn();
+          $(this).addClass("border border-3 border-danger");
+        });
+
+        // Validación jQuery en tiempo real
+        $("#formSuscripcion").on("submit", function (e) {
+          e.preventDefault();
+          if (this.checkValidity()) {
+            // Sanitización simple (evitar inyección básica)
+            const nombre = $("#nombreUser").val().replace(/[<>]/g, "");
+            $("#feedbackSuscripcion").text(
+              "¡Gracias " + nombre + "! Te has suscrito correctamente.",
+            );
+            this.reset();
+            $(this).removeClass("was-validated");
+          } else {
+            $(this).addClass("was-validated");
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
